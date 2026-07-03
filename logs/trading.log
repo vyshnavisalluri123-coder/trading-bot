@@ -1,0 +1,54 @@
+2026-07-02 20:52:21,306 | INFO | API Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-02 20:52:22,327 | ERROR | APIError(code=-2015): Invalid API-key, IP, or permissions for action
+Traceback (most recent call last):
+  File "C:\Users\sallu\trading_bot\bot\orders.py", line 22, in place_order
+    response = client.futures_create_order(**params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sallu\trading_bot\venv\Lib\site-packages\binance\client.py", line 7948, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sallu\trading_bot\venv\Lib\site-packages\binance\client.py", line 148, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sallu\trading_bot\venv\Lib\site-packages\binance\client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sallu\trading_bot\venv\Lib\site-packages\binance\client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-02 20:53:57,417 | INFO | API Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-02 20:53:58,583 | ERROR | APIError(code=-2015): Invalid API-key, IP, or permissions for action
+Traceback (most recent call last):
+  File "C:\Users\sallu\trading_bot\bot\orders.py", line 22, in place_order
+    response = client.futures_create_order(**params)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sallu\trading_bot\venv\Lib\site-packages\binance\client.py", line 7948, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sallu\trading_bot\venv\Lib\site-packages\binance\client.py", line 148, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sallu\trading_bot\venv\Lib\site-packages\binance\client.py", line 111, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sallu\trading_bot\venv\Lib\site-packages\binance\client.py", line 120, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-02 21:09:39,572 | INFO | Order Request: {'symbol': 'BTCUSDC', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-02 21:09:41,194 | INFO | Order Response: {'code': -4164, 'msg': "Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-07-02 21:10:20,209 | INFO | Order Request: {'symbol': 'BTCUSDC', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-07-02 21:10:21,911 | INFO | Order Response: {'orderId': 660801690, 'symbol': 'BTCUSDC', 'status': 'NEW', 'clientOrderId': 'PDkWZ6HMaZ3I2cgd4jmSmN', 'price': '0.0', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783006821806}
+2026-07-02 21:11:05,270 | INFO | Order Request: {'symbol': 'BTCUSDC', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-07-02 21:11:06,954 | INFO | Order Response: {'orderId': 660808602, 'symbol': 'BTCUSDC', 'status': 'NEW', 'clientOrderId': 'CGbLXr8nlu4z92TgGU6uoX', 'price': '0.0', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783006866865}
+2026-07-02 21:11:30,879 | INFO | Order Request: {'symbol': 'BTCUSDC', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 200000.0, 'timeInForce': 'GTC'}
+2026-07-02 21:11:32,462 | INFO | Order Response: {'orderId': 660813349, 'symbol': 'BTCUSDC', 'status': 'NEW', 'clientOrderId': 'EjBRJ5M59pq6B4hY6WxhuS', 'price': '200000.0', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783006892369}
+2026-07-02 21:14:46,484 | INFO | Order Request: {'symbol': 'BTCUSDC', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-07-02 21:14:48,198 | INFO | Order Response: {'orderId': 660840571, 'symbol': 'BTCUSDC', 'status': 'NEW', 'clientOrderId': '6RmVXBx0eioTz8xsU6Vwsl', 'price': '0.0', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783007088054}
+2026-07-02 21:17:08,035 | INFO | Order Request: {'symbol': 'BTCUSDC', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'newOrderRespType': 'RESULT'}
+2026-07-02 21:17:09,700 | INFO | Order Response: {'orderId': 660858454, 'symbol': 'BTCUSDC', 'status': 'FILLED', 'clientOrderId': 'kobtlFBVZx7Fs59agONPEe', 'price': '0.0', 'origQty': '0.002', 'executedQty': '0.002', 'cumQty': '0.002', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783007229616}
+2026-07-02 21:17:15,099 | INFO | Order Request: {'symbol': 'BTCUSDC', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'newOrderRespType': 'RESULT', 'price': 200000.0, 'timeInForce': 'GTC'}
+2026-07-02 21:17:16,883 | INFO | Order Response: {'orderId': 660859083, 'symbol': 'BTCUSDC', 'status': 'NEW', 'clientOrderId': 'SGBHZb4ePxOeYK7vbxynaM', 'price': '200000.0', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783007236695}
+2026-07-02 21:18:37,619 | INFO | Order Request: {'symbol': 'BTCUSDC', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'newOrderRespType': 'RESULT'}
+2026-07-02 21:18:39,419 | INFO | Order Response: {'orderId': 660873129, 'symbol': 'BTCUSDC', 'status': 'FILLED', 'clientOrderId': 'D5LdVMbDKJySrZQi5HOgSv', 'price': '0.0', 'origQty': '0.002', 'executedQty': '0.002', 'cumQty': '0.002', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783007319285}
+2026-07-02 21:18:44,115 | INFO | Order Request: {'symbol': 'BTCUSDC', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'newOrderRespType': 'RESULT', 'price': 200000.0, 'timeInForce': 'GTC'}
+2026-07-02 21:18:45,868 | INFO | Order Response: {'orderId': 660874487, 'symbol': 'BTCUSDC', 'status': 'NEW', 'clientOrderId': '9XQeXBVFJ9lXmSjaUT5fMP', 'price': '200000.0', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.0', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783007325717}
